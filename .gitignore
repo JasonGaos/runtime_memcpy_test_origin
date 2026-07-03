@@ -1,0 +1,4 @@
+build/
+out/
+output_msg.txt
+.DS_Store
